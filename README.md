@@ -7,6 +7,7 @@ This dashboard analyzes Virat Kohli's career statistics across different formats
 - Pivot Tables
 - Pivot Charts
 - Slicers
+- bar graph
 
 ## Dashboard Features
 - Total Runs
